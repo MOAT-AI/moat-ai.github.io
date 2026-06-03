@@ -11,7 +11,7 @@
   --accent: #0c7f95;
   --accent-strong: #0a5d70;
   --warm: #b7653c;
-  --shadow: 0 24px 70px rgba(7, 26, 38, 0.16);
+  --shadow: 0 16px 40px rgba(7, 26, 38, 0.16);
   --shadow-soft: 0 18px 40px rgba(7, 26, 38, 0.12);
 }
 
@@ -26,12 +26,25 @@ html {
 body {
   margin: 0;
   color: var(--ink);
+  background: var(--bg-bottom);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.65;
+}
+
+/* Page backdrop on a fixed, viewport-sized layer: rasterized once and
+   composited, so it is never re-painted while scrolling. This keeps the
+   animated smooth-scroll cheap in Firefox. Note: the gradient is now
+   viewport-relative rather than spanning the full page height. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   background:
     radial-gradient(circle at top left, rgba(21, 137, 160, 0.18), transparent 28%),
     radial-gradient(circle at 85% 10%, rgba(183, 101, 60, 0.22), transparent 24%),
     linear-gradient(180deg, var(--bg-top) 0%, #173247 22%, #d7c8b3 72%, var(--bg-bottom) 100%);
-  font-family: Georgia, "Times New Roman", serif;
-  line-height: 1.65;
 }
 
 a {
@@ -67,6 +80,9 @@ img {
      makes scrolling very sluggish in Firefox. */
   background: rgba(6, 21, 31, 0.92);
   box-shadow: 0 12px 30px rgba(4, 15, 23, 0.25);
+  /* Promote the sticky header to its own compositor layer so the content
+     scrolling beneath it is not re-rasterized with its shadow every frame. */
+  will-change: transform;
 }
 
 .site-mark {
