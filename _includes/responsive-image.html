@@ -1,0 +1,28 @@
+{%- comment -%}
+Responsive <picture> with WebP srcset (480/960/1600w) + downscaled PNG fallback.
+
+Expects variant files generated alongside the source:
+  {base}-480.webp  {base}-960.webp  {base}-1600.webp  {base}-1600.png
+
+Params:
+  base          - path without extension, e.g. /Pictures/featured/moat-network-map (required)
+  alt           - alt text (required)
+  sizes         - sizes attribute (default: 100vw)
+  class         - class applied to the <img> (optional)
+  loading       - lazy | eager (default: lazy)
+  fetchpriority - e.g. "high" for the LCP image (optional)
+{%- endcomment -%}
+{%- assign img_sizes = include.sizes | default: '100vw' -%}
+{%- assign img_loading = include.loading | default: 'lazy' -%}
+<picture>
+  <source
+    type="image/webp"
+    srcset="{{ include.base | append: '-480.webp' | relative_url }} 480w, {{ include.base | append: '-960.webp' | relative_url }} 960w, {{ include.base | append: '-1600.webp' | relative_url }} 1600w"
+    sizes="{{ img_sizes }}">
+  <img
+    {% if include.class %}class="{{ include.class }}" {% endif %}src="{{ include.base | append: '-1600.png' | relative_url }}"
+    alt="{{ include.alt }}"
+    loading="{{ img_loading }}"
+    decoding="async"{% if include.fetchpriority %}
+    fetchpriority="{{ include.fetchpriority }}"{% endif %}>
+</picture>

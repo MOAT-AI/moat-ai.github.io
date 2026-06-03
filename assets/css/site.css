@@ -222,6 +222,18 @@ img {
   min-height: 280px;
 }
 
+.hero-image-card picture,
+.hero-gallery-card picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.section-figure picture {
+  display: block;
+  width: 100%;
+}
+
 .hero-image {
   width: 100%;
   height: 100%;

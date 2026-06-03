@@ -45,11 +45,13 @@
 
           <aside class="hero-visual" aria-label="MOAT visual identity">
             <figure class="hero-image-card">
-              <img
-                class="hero-image"
-                src="{{ '/Pictures/featured/moat-network-map.png' | relative_url }}"
-                alt="MOAT map graphic connecting accelerator laboratories across the United States"
-              >
+              {% include responsive-image.html
+                 base="/Pictures/featured/moat-network-map"
+                 class="hero-image"
+                 alt="MOAT map graphic connecting accelerator laboratories across the United States"
+                 sizes="(max-width: 900px) calc(100vw - 2rem), 520px"
+                 loading="eager"
+                 fetchpriority="high" %}
             </figure>
             <div class="hero-support-card">
               <p class="placeholder-label">Collaboration Focus</p>
@@ -58,13 +60,22 @@
             </div>
             <div class="hero-gallery" aria-label="MOAT image gallery">
               <figure class="hero-gallery-card">
-                <img src="{{ '/Pictures/featured/moat-collaboration-room.png' | relative_url }}" alt="MOAT collaborators gathered in front of a presentation screen">
+                {% include responsive-image.html
+                   base="/Pictures/featured/moat-collaboration-room"
+                   alt="MOAT collaborators gathered in front of a presentation screen"
+                   sizes="(max-width: 900px) 45vw, 170px" %}
               </figure>
               <figure class="hero-gallery-card">
-                <img src="{{ '/Pictures/featured/moat-control-room.png' | relative_url }}" alt="Accelerator operations room with multiple monitoring displays">
+                {% include responsive-image.html
+                   base="/Pictures/featured/moat-control-room"
+                   alt="Accelerator operations room with multiple monitoring displays"
+                   sizes="(max-width: 900px) 45vw, 170px" %}
               </figure>
               <figure class="hero-gallery-card">
-                <img src="{{ '/Pictures/featured/moat-agent-ecosystem.png' | relative_url }}" alt="Concept diagram of an AI-enabled accelerator tooling ecosystem">
+                {% include responsive-image.html
+                   base="/Pictures/featured/moat-agent-ecosystem"
+                   alt="Concept diagram of an AI-enabled accelerator tooling ecosystem"
+                   sizes="(max-width: 900px) 45vw, 170px" %}
               </figure>
             </div>
           </aside>
@@ -98,12 +109,12 @@
             </div>
 
             {% if section.image_path %}
+              {% assign section_image_base = section.image_path | remove: '.png' %}
               <figure class="section-figure">
-                <img
-                  src="{{ section.image_path | relative_url }}"
-                  alt="{{ section.image_alt }}"
-                  loading="lazy"
-                >
+                {% include responsive-image.html
+                   base=section_image_base
+                   alt=section.image_alt
+                   sizes="(max-width: 1050px) calc(100vw - 2rem), 540px" %}
                 {% if section.image_caption %}
                   <figcaption>{{ section.image_caption }}</figcaption>
                 {% endif %}
