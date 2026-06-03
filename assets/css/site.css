@@ -62,8 +62,10 @@ img {
   padding: 0.9rem 1.2rem;
   border: 1px solid rgba(145, 190, 219, 0.22);
   border-radius: 999px;
-  background: rgba(6, 21, 31, 0.78);
-  backdrop-filter: blur(18px);
+  /* Opaque-ish background instead of a sticky backdrop-filter: blur(),
+     which forces a framebuffer read-back on every scroll frame and
+     makes scrolling very sluggish in Firefox. */
+  background: rgba(6, 21, 31, 0.92);
   box-shadow: 0 12px 30px rgba(4, 15, 23, 0.25);
 }
 
@@ -122,7 +124,9 @@ img {
 .overview-card {
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
-  backdrop-filter: blur(10px);
+  /* No backdrop-filter here: these panels' backgrounds are ~99% opaque,
+     so the blur was invisible but still allocated a costly backdrop layer
+     per panel -- a major scroll-jank source in Firefox. */
 }
 
 .hero-copy {
