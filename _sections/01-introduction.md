@@ -9,7 +9,9 @@ image_caption: A working MOAT framing graphic that situates the collaboration ac
 ---
 ## What Is MOAT?
 
-The **Multi-Office Accelerator Team (MOAT) Collaboration** was created in 2025 as part of the U.S. Department of Energy Genesis Mission. It began as a seed effort within the Genesis Mission's Transformational AI Model Consortium, bringing together seven national laboratories to coordinate AI work for particle accelerators.
+The **Multi-Office Accelerator Team (MOAT) Collaboration** was created in 2025 as part of the U.S. Department of Energy Genesis Mission. It began as the MOAT-Seed project within the Genesis Mission's Transformational AI Model Consortium (ModCon), bringing together seven national laboratories to coordinate AI work for particle accelerators. The seed team demonstrated agentic AI workflows for accelerator operations and design, built around the Osprey platform, which has since been deployed at nearly a dozen particle accelerators.
+
+Since the Genesis Mission selected its Phase I and Phase II projects in 2026, MOAT has become a collaboration of several Genesis projects on AI for accelerators. Each project keeps its own goals and funding, and the projects work together on shared tools, standards, and infrastructure. The current member projects are listed under [Participants](#participants).
 
 MOAT provides a shared framework for linking institutions, technical efforts, and emerging tools across the accelerator community. It is intended to support coordination, reuse, and joint progress in areas where AI can strengthen accelerator science, engineering, operations, and workforce development.
 

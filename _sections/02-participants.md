@@ -2,21 +2,17 @@
 title: Participants
 order: 2
 anchor: participants
-summary: Founding laboratories and the collaboration's expected growth.
+summary: The Genesis Mission projects that make up MOAT and their partner institutions.
 image_path: /Pictures/featured/moat-control-room.png
 image_alt: Accelerator control room with operators and multiple monitoring displays.
 image_caption: A facility operations environment representative of the communities and workflows MOAT aims to connect.
 ---
-## Current Collaboration Footprint
+## Member Projects
 
-MOAT began with participation from seven national laboratories:
+MOAT brings together the following U.S. Department of Energy Genesis Mission projects:
 
-- Lawrence Berkeley National Laboratory (LBNL)
-- Argonne National Laboratory (ANL)
-- Brookhaven National Laboratory (BNL)
-- Fermi National Accelerator Laboratory (FNAL)
-- Thomas Jefferson National Accelerator Facility (JLAB)
-- Oak Ridge National Laboratory (ORNL)
-- SLAC National Accelerator Laboratory (SLAC)
+- **[MOAT-Core (Genesis Phase II)](https://newscenter.lbl.gov/2026/10/08/super-intelligence-for-particle-accelerators-gets-another-boost/)**. Partners: LBNL, ANL, BNL, FNAL, ORNL, PNNL, SLAC, JLAB, Cornell University, Michigan State University, Old Dominion University, the University of Chicago, Kitware, NVIDIA, RadiaSoft, and xLight.
+- **[AI-Driven, Self-Learning Digital Twins for Robust Operation of Particle Accelerators (Genesis Phase I)](https://www.jlab.org/digital-twins-particle-accelerators)**. Partners: BNL, JLAB, Cornell University, Rensselaer Polytechnic Institute, RadiaSoft, and Cosylab.
+- **[AI-Enabled Digital Twin for Scalable Injector Optimization and Control (Genesis Phase I)](https://www.jlab.org/ai-enabled-digital-twin-injector-optimization-and-control)**. Partners: Old Dominion University, JLAB, PNNL, and LBNL.
 
-This founding group provides MOAT's initial base for coordination, shared planning, and technical alignment within the Genesis Mission context. Over time, the collaboration is expected to expand through additional participation from other national laboratories, academia, and industry.
+Each project keeps its own goals and funding. MOAT is where they coordinate, share tools and data standards, and plan joint demonstrations.

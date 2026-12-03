@@ -13,8 +13,8 @@ The MOAT collaboration is helping shape an AI-enabled ecosystem for particle acc
 
 ## Core Elements
 
-- **Agentic platforms:** including efforts such as Osprey that support scientific and technical workflows.
-- **Virtual accelerators and digital twins:** shared environments for modeling, testing, and demonstration.
+- **Agentic platforms:** including Osprey, the MOAT platform that connects reasoning models with accelerator tools and is now used at nearly a dozen accelerators.
+- **Virtual accelerators and digital twins:** shared environments for modeling, testing, and demonstration, including the digital twins built by MOAT member projects at Brookhaven and Jefferson Lab.
 - **Marketplaces and benchmarks:** common spaces for comparing models, skills, workflows, codes, and related assets.
 - **Shared interfaces and tooling:** more standardized ways to connect tools, teams, and technical components across the ecosystem.
 
